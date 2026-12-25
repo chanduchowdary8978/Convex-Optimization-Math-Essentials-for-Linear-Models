@@ -72,3 +72,12 @@ Final/
 
 ---
 
+---
+
+## Interpreting the reported experiments
+
+The results in this repository are experiment-specific and intentionally include a failed model configuration. In particular, the polynomial + LASSO result (MSE 5.6105, R² −3.2135) is worse than the mean-prediction baseline on the evaluated split; it is evidence of a poor configuration/fit, not a successful model. The California Housing result (R² ≈ 0.68) and Breast Cancer cross-validation results belong to different datasets and tasks and must not be compared as if they measured the same objective.
+
+For each experiment, distinguish training objective from held-out evaluation, state the split or cross-validation protocol, and report the regularization convention consistently (for example, whether λ multiplies the penalty directly or is represented as its inverse). A negative test R² is possible and means the model performs worse than predicting the test-set target mean; it is not a software error by itself.
+
+This repository is a collection of mathematical and computational experiments/notebooks, not a single deployed model. The folder names and notebook outputs are the source of truth for the individual exercises.
